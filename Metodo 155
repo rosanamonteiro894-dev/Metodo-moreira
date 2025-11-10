@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Moreira Gratuito Auto 50M</title>
+    <style>
+        /* Fundo do site */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Pop-up */
+        .popup {
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 350px;
+            width: 100%;
+            animation: popIn 0.5s ease-out;
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        input[type="password"] {
+            padding: 12px;
+            width: 80%;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            font-size: 16px;
+            transition: border 0.3s;
+        }
+
+        input[type="password"]:focus {
+            border-color: #2575fc;
+            outline: none;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: #2575fc;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            background-color: #1a5cd1;
+            transform: scale(1.05);
+        }
+
+        .error {
+            color: red;
+            margin-top: 15px;
+            display: none;
+            font-weight: bold;
+            animation: shake 0.3s;
+        }
+
+        @keyframes shake {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            50% { transform: translateX(5px); }
+            75% { transform: translateX(-5px); }
+            100% { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="popup">
+        <h1>Método Moreira Gratuito Auto 50M</h1>
+        <p>Digite a senha para acessar:</p>
+        <input type="password" id="senha" placeholder="Senha">
+        <br>
+        <button onclick="verificarSenha()">Entrar</button>
+        <p class="error" id="erro">Senha incorreta. Tente novamente!</p>
+    </div>
+
+    <script>
+        function verificarSenha() {
+            const senha = document.getElementById('senha').value;
+            const erro = document.getElementById('erro');
+            if (senha === 'gratis155') {
+                window.location.href = 'https://www.roblox.com/share?code=102d7035a72c8249b65bcd0e3b403422&type=Server';
+            } else {
+                erro.style.display = 'block';
+                // Reinicia a animação de shake
+                erro.classList.remove('shake');
+                void erro.offsetWidth; // Trigger reflow
+                erro.classList.add('shake');
+            }
+        }
+    </script>
+</body>
+</html>
